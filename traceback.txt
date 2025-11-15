@@ -1,0 +1,42 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/scripts/gui/screen_preferences.rpy", line 10, in script
+    init python:
+  File "game/scripts/gui/screen_preferences.rpy", line 54, in <module>
+    ensure_dialogue_font_size()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "game/scripts/gui/screen_preferences.rpy", line 40, in ensure_dialogue_font_size
+    persistent.say_dialogue_font_size = int(_clamp(persistent.say_dialogue_font_size, min_size, max_size))
+                                            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+  File "game/scripts/gui/screen_preferences.rpy", line 33, in _clamp
+    return max(min_value, min(value, max_value))
+                          ~~~^^^^^^^^^^^^^^^^^^ 
+TypeError: '<' not supported between instances of 'int' and 'NoneType'
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "game/scripts/gui/screen_preferences.rpy", line 10, in script
+    init python:
+  File "renpy/ast.py", line 1187, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1260, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "game/scripts/gui/screen_preferences.rpy", line 54, in <module>
+    ensure_dialogue_font_size()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "game/scripts/gui/screen_preferences.rpy", line 40, in ensure_dialogue_font_size
+    persistent.say_dialogue_font_size = int(_clamp(persistent.say_dialogue_font_size, min_size, max_size))
+                                            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+  File "game/scripts/gui/screen_preferences.rpy", line 33, in _clamp
+    return max(min_value, min(value, max_value))
+                          ~~~^^^^^^^^^^^^^^^^^^ 
+TypeError: '<' not supported between instances of 'int' and 'NoneType'
+
+Windows-11-10.0.26100-SP0 AMD64
+Ren'Py 8.4.1.25072401
+Violation Nation v0.0.8
+Wed Nov  5 13:51:19 2025

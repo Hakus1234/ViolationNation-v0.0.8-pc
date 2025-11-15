@@ -1,0 +1,33 @@
+2025-11-05 17:20:21 UTC
+Windows-11-10.0.26100-SP0
+Ren'Py 8.4.1.25072401
+
+Violation Nation
+v0.0.8
+Built at 2025-06-22 17:40:34 UTC
+
+Early init took 103 ms
+Loading error handling took 216 ms
+Loading script took 6035 ms
+Loading save slot metadata took 39 ms
+Loading persistent took 0 ms
+Set script version to: (8, 3, 6)
+Running init code took 110 ms
+Loading analysis data took 0 ms
+Analyze and compile ATL took 11 ms
+Reloading save slot metadata took 15 ms
+Dump and make backups took 63 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 80 ms
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: b"Couldn't load nvlib." (can be ignored)
+Creating interface object took 4 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 52 ms
+Save screen analysis took 411 ms
+Save pyanalysis took 7 ms
+Save bytecode took 53 ms
